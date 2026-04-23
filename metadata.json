@@ -1,0 +1,6 @@
+{
+  "name": "Moto Safe Sud-Kivu",
+  "description": "Sécurité pour taxis-motos : partagez vos trajets et envoyez des alertes SOS rapidement.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Moto Safe Sud-Kivu",
+  "short_name": "MotoSafe",
+  "description": "Sécurité pour taxis-motos au Sud-Kivu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/moto_safe_logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
